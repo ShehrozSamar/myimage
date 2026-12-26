@@ -1,0 +1,8 @@
+# Keep version-control and CI metadata out of the image build context.
+# The Dockerfile copies the whole context, so without this the .git
+# directory would be baked into the image.
+.git
+.github
+.gitignore
+.dockerignore
+README.md
